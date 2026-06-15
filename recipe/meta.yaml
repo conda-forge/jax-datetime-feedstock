@@ -34,7 +34,7 @@ test:
     - python {{ python_min }}
 
 about:
-  home: https://pypi.org/project/jax-datetime/
+  home: https://github.com/google/jax-datetime
   summary: JAX compatible datetime and timedelta types
   license: Apache-2.0
   license_file: LICENSE
