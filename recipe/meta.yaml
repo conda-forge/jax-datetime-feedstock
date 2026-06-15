@@ -1,4 +1,4 @@
-{% set version = "0.1.0" %}
+{% set version = "0.1.2" %}
 {% set python_min = "3.11.0" %} 
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jax-datetime/jax_datetime-{{ version }}.tar.gz
-  sha256: 76955cfb76d9246adc33c899149bbf97febd09ab3eaf2101b38ea0467cbd23e3
+  sha256: 4fa9e8f1c4090c1b4fd51f4daee16e4267d5682033be980064c5f647b6f1073b
 
 build:
   noarch: python
@@ -34,7 +34,7 @@ test:
     - python {{ python_min }}
 
 about:
-  home: https://pypi.org/project/jax-datetime/
+  home: https://github.com/google/jax-datetime
   summary: JAX compatible datetime and timedelta types
   license: Apache-2.0
   license_file: LICENSE
